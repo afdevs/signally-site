@@ -18,7 +18,7 @@ export const privacy = {
 
   updated: {
     label: 'Última actualización',
-    value: '4 de septiembre de 2026',
+    value: '23 de diciembre de 2026',
   },
 
   sections: [
@@ -109,7 +109,16 @@ export const privacy = {
       ],
     },
     {
-      title: '12. Modificación de esta política',
+      title: '12. Complemento y extensión de Gmail',
+      paragraphs: [
+        "Cuando usa el complemento o la extensión de Signally para Gmail, recibimos su dirección de correo de Google, así como el remitente, los destinatarios y el tipo (mensaje nuevo, respuesta, reenvío) del mensaje que está redactando. Esta información solo sirve para elegir la firma adecuada e insertarla.",
+        "El contenido y el asunto de sus mensajes no se envían ni se conservan en Signally. La extensión los lee localmente, en su navegador, para determinar el tipo de mensaje y evitar una firma duplicada. El complemento no lee el contenido de los mensajes.",
+        "El uso de la información recibida de las API de Google cumple la política de uso limitado (Limited Use) de Google. No se vende, no se transfiere a terceros fuera del alojamiento del servicio y no se usa con fines publicitarios ni para entrenar modelos.",
+        "La extensión conserva en su navegador el token de sesión durante la sesión y la dirección de correo usada para volver a conectarse. El servicio registra las llamadas (cuenta, fecha, función invocada).",
+      ],
+    },
+    {
+      title: '13. Modificación de esta política',
       paragraphs: [
         'Esta política puede evolucionar, en particular si cambia un proveedor o una funcionalidad. La fecha de última actualización figura al principio de la página, y toda modificación sustancial se comunica a los clientes.',
       ],
