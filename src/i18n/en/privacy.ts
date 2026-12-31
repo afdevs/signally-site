@@ -18,7 +18,7 @@ export const privacy = {
 
   updated: {
     label: 'Last updated',
-    value: '4 September 2026',
+    value: '23 December 2026',
   },
 
   sections: [
@@ -109,7 +109,16 @@ export const privacy = {
       ],
     },
     {
-      title: '12. Changes to this policy',
+      title: '12. Gmail add-on and extension',
+      paragraphs: [
+        "When you use the Signally add-on or extension for Gmail, we receive your Google email address, together with the sender, the recipients and the type (new message, reply, forward) of the message being written. This information is used only to choose the right signature and insert it.",
+        "The content and subject of your messages are neither sent to nor stored by Signally. The extension reads them locally, in your browser, to determine the message type and avoid a double signature. The add-on does not read message content.",
+        "Our use of information received from Google APIs adheres to Google's Limited Use requirements. It is not sold, not transferred to third parties other than the hosting of the service, and not used for advertising or to train models.",
+        "The extension keeps the sign-in token in your browser for the session, and the email address used to sign back in. The service logs calls (account, date, function called).",
+      ],
+    },
+    {
+      title: '13. Changes to this policy',
       paragraphs: [
         'This policy may change, in particular when a provider or a feature changes. The date of the last update appears at the top of the page, and any substantial change is brought to customers’ attention.',
       ],

@@ -21,7 +21,7 @@ export const privacy = {
 
   updated: {
     label: 'Dernière mise à jour',
-    value: '4 septembre 2026',
+    value: '23 décembre 2026',
   },
 
   sections: [
@@ -112,7 +112,16 @@ export const privacy = {
       ],
     },
     {
-      title: '12. Modification de cette politique',
+      title: '12. Add-on et extension Gmail',
+      paragraphs: [
+        "Lorsque vous utilisez l'add-on ou l'extension Signally pour Gmail, nous recevons votre adresse e-mail Google, ainsi que l'expéditeur, les destinataires et le type (nouveau message, réponse, transfert) du message en cours de rédaction. Ces informations servent uniquement à choisir la signature adaptée et à l'insérer.",
+        "Le contenu et l'objet de vos messages ne sont ni envoyés ni conservés par Signally. L'extension les lit localement, dans votre navigateur, pour déterminer le type de message et éviter une double signature. L'add-on ne lit pas le contenu des messages.",
+        "L'utilisation des informations reçues des API Google respecte la politique d'utilisation limitée (Limited Use) de Google. Elles ne sont ni vendues, ni transférées à des tiers hors hébergement du service, ni utilisées à des fins publicitaires ou pour entraîner des modèles.",
+        "L'extension conserve dans votre navigateur le jeton de connexion, le temps de la session, et l'adresse e-mail utilisée pour la reconnexion. Le service journalise les appels (compte, date, fonction appelée).",
+      ],
+    },
+    {
+      title: '13. Modification de cette politique',
       paragraphs: [
         "Cette politique peut évoluer, notamment en cas de changement de prestataire ou de fonctionnalité. La date de dernière mise à jour figure en tête de page, et toute modification substantielle est portée à la connaissance des clients.",
       ],
